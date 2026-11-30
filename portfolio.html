@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólió</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schoolbell&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <nav role="navigation">
+      <div id="menuToggle">
+        <input type="checkbox" id="menuCheckbox" />
+        <span></span>
+        <span></span>
+        <span></span>
+        <ul id="menu">
+          <li>
+            <a href="#tagok">Tagok</a>
+          </li>
+          <li>
+            <a href="#projektek">Projektek</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="elek">
+      <h1>
+        <div class="kez">
+          Üdvözlünk a
+          <div class="kek">Kapusok</div>
+          <div class="kez">portfóliójában!</div>
+        </div>
+      </h1>
+      <br />
+      <br />
+      <br />
+      <p class="bold" id="tagok">Kik vagyunk mi?</p>
+      <div class="container">
+        <div class="uveg">
+          <div class="cim">Gyapjas Dávid</div>
+          <p class="gmail">gyapjasdavid@gmail.com</p>
+          <hr class="elvalaszto" />
+          <p>Dávid felelős a HTML-ért és a kreatív dolgokért.</p>
+        </div>
+        <div class="uveg">
+          <div class="cim">Balogh Árpád</div>
+          <p class="gmail">balogharpad@gmail.com</p>
+          <hr class="elvalaszto" />
+          <p>Árpi felelős a JavaScript-ért és a képek készítéséért.</p>
+        </div>
+        <div class="uveg">
+          <div class="cim">Véró-Magony Konrád</div>
+          <p class="gmail">veromagonykonrad@gmail.com</p>
+          <hr class="elvalaszto" />
+          <p>Koni a felelős a CSS-ért, illetve a Gantt-diagramért.</p>
+        </div>
+      </div>
+    </div>
+    <br />
+
+    <div class="projekt-hatter" id="projektek">
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <div class="elek">
+        <h1><div class="kek">Eddigi projektjeink</div></h1>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <div class="container">
+          <div class="uveg">
+            <div class="cim">Visszaszámláló</div>
+            <hr class="elvalaszto" />
+            <p class="kozep">HTML visszaszámláló különböző eseményekkel.</p>
+          </div>
+          <div class="uveg">
+            <div class="cim">Memóriakártya</div>
+            <hr class="elvalaszto" />
+            <p class="kozep">Memóriajáték egyedi képekkel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.querySelectorAll("#menu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.getElementById("menuCheckbox").checked = false;
+        });
+      });
+    </script>
+  </body>
+</html>
